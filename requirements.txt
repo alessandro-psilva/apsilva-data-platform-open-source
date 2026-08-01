@@ -1,0 +1,13 @@
+# No version pins on purpose: this file is installed both in the plain
+# etl-runner debug image (where "latest compatible" is fine) and in the
+# Airflow image alongside Airflow's own --constraint file, which already
+# pins exact, mutually-compatible versions for anything it cares about
+# (e.g. SQLAlchemy 1.4.x for Airflow 2.9.x). Any pin here that disagrees
+# with that constraints file breaks the Airflow image build.
+pandas
+SQLAlchemy
+psycopg2-binary
+python-dotenv
+requests
+kafka-python
+boto3

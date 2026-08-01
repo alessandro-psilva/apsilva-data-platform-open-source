@@ -1,0 +1,26 @@
+# Secrets / environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Spark / Ivy package cache (if ever mounted locally)
+.ivy2/
+spark-warehouse/
+
+# Large binaries that should never be committed
+*.jar
+
+# IDE
+.idea/
+.vscode/
+
+# Screenshots ARE tracked — docs/EVIDENCIAS.md embeds them as the actual
+# challenge deliverable, so they need to be committed, not ignored.
+
+# OS
+.DS_Store
